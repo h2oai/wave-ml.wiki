@@ -12,7 +12,7 @@ Another thing to mention; this is needed because predictions are made on instanc
 
 ### Storing models
 
-Saving and loading of a model is available in `ML API`. This functionality is temporary however as `save_model()` will became `deploy_model()` later, once we have a functional infrastructure in place with `H2O-3` support. The goal was to provide a way to store and load model for `H2O-3` instance.
+Saving and loading the model is available in `ML API`. This functionality is temporary however as `save_model()` will became `deploy_model()` later, once we have a functional infrastructure in place with `H2O-3` support. The goal was to provide a way to store and load model for `H2O-3` instance.
 
 Since the models are stored as binary models, the downside is also the incompatibility between the `H2O` versions.
 
