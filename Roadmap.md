@@ -1,4 +1,4 @@
-# H2O Wave ML Roadmap
+# Wave ML Roadmap
 
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are on-going.
 
