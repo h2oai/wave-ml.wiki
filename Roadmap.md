@@ -12,7 +12,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored.
 ## Core functionality
 - [ ] Explore the possibilities to spin *H2O-3* on *H2O Steam*.
 - [ ] Look at the *MOJO* as the alternative way of loading a model into *Wave ML*.
-- [ ] Create a binary
+- [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 
 ## API
 - [ ] Provide a way to *explain* a model.
