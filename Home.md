@@ -1,1 +1,1 @@
-Welcome to the wave-ml wiki!
+Welcome to the Wave ML wiki!
