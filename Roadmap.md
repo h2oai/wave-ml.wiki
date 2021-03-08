@@ -1,16 +1,17 @@
 # H2O Wave ML Roadmap
 
-The roadmap page lists topics both scheduled to be implemented and/or explored.
+The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are on-going.
 
 ## v0.4.0 (March 2021)
 - [ ] Integrate *H2O DriverlessAI* client with current codebase. Unify the API and make *DAI* usable locally if available.
-- [ ] Support *H2O Steam*, if available, to instantiate *DAI*. We should be able to spin off both plane and multinode instances.
+- [ ] Support *H2O Steam*, if available, to instantiate *DAI*. We should be able to spin both plane and multinode instances.
 - [ ] Integrate *OpenID* with *WaveML* so *DAI* can be used both with user/password and token approach.
 
 # Topics
 
 ## Core functionality
 - [ ] Explore the possibilities to spin *H2O-3* on *H2O Steam*.
+- [ ] Explore the model deployment process using *MLOps*.
 - [ ] Look at the *MOJO* as the alternative way of loading a model into *Wave ML*.
 - [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 
