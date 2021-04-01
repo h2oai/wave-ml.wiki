@@ -2,7 +2,7 @@
 
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are on-going.
 
-## v0.4.0 (March 2021)
+## v0.4.0 (April 2021)
 - [ ] Integrate *H2O DriverlessAI* client with current codebase. Unify the API and make *DAI* usable locally if available.
 - [ ] Support *H2O Steam*, if available, to instantiate *DAI*. We should be able to spin both plane and multinode instances.
 - [ ] Integrate *OpenID* with *WaveML* so *DAI* can be used both with user/password and token approach.
@@ -20,6 +20,9 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 
 ## API
 - [ ] Provide a way to *explain* a model.
+
+## CI/CD
+- [ ] Set up automatic testing to test Steam->DAI->MLOps integration.
 
 ## Documentation
 - [ ] Move API from GitHub frontpage to a more appropriate place. We might use another repository to carry *Wave* and *Wave ML* docs together.
