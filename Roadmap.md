@@ -12,7 +12,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 
 ## Core functionality
 - [ ] Explore the possibilities to spin *H2O-3* on *H2O Steam*.
-- [ ] Explore the model deployment process using *MLOps*.
+- [x] Explore the model deployment process using *MLOps*.
 - [ ] Look at the *MOJO* and *Python scoring pipeline* as the alternative way of loading a model into *Wave ML*.
 - [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 - [ ] Train model from `Pandas.DataFrame` and `H2OFrame`.
