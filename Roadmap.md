@@ -20,6 +20,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [ ] Look at the *MOJO* and *Python scoring pipeline* as the alternative way of loading a model into *Wave ML*.
 - [ ] Train model from `Pandas.DataFrame` and `H2OFrame`.
 - [ ] Explore the advantages of automatic data typing for the rest of the columns (other than a target column).
+- [ ] Provide a way to pass a DAI/H2O-3 client for user.
 
 ## API
 - [ ] Provide a way to *explain* a model. (Might be not possible from MLOps yet).
