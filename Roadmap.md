@@ -5,14 +5,12 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 ## v0.5.0 (April 2021)
 - [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 
-## v0.4.0 (April 2021)
-- [ ] Move API from GitHub frontpage to a more appropriate place.
-
-## v0.4.0 (March 2021)
+## v0.4.0 (March 2021 - April 2021)
 - [x] Integrate *H2O DriverlessAI* client with current codebase. Unify the API and make *DAI* usable locally if available.
 - [x] Support *H2O Steam*, if available, to instantiate *DAI*. We should be able to spin both plane and multinode instances.
 - [x] Integrate *OpenID* with *WaveML* so *DAI* can be used both with user/password and token approach.
 - [x] Provide a way to *deploy* a model and *predict* on the deployed model.
+- [ ] Move API from GitHub frontpage to a more appropriate place.
 
 # Topics
 
