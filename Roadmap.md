@@ -22,7 +22,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [ ] Explore the advantages of automatic data typing for the rest of the columns (other than a target column).
 
 ## API
-- [ ] Provide a way to *explain* a model.
+- [ ] Provide a way to *explain* a model. (Might be not possible from MLOps yet).
 
 ## CI/CD
 - [ ] Set up automatic testing to test Steam->DAI->MLOps integration.
