@@ -19,8 +19,13 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [x] Explore the model deployment process using *MLOps*.
 - [ ] Look at the *MOJO* and *Python scoring pipeline* as the alternative way of loading a model into *Wave ML*.
 - [ ] Train model from `Pandas.DataFrame` and `H2OFrame`.
+- [ ] Provide a way to pass a DAI/H2O-3 client for the user.
+- [ ] Explore the advantages of having a component to Wave able to handle building and deploying of a model.
+
+## ML oriented functionality
 - [ ] Explore the advantages of automatic data typing for the rest of the columns (other than a target column).
-- [ ] Provide a way to pass a DAI/H2O-3 client for user.
+- [ ] Incorporate a validation dataset option for the model building process.
+- [ ] Provide hyper-parameters for the model building.
 
 ## API
 - [ ] Provide a way to *explain* a model. (Might be not possible from MLOps yet).
