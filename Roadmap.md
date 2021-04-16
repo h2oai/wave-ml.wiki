@@ -36,3 +36,5 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 ## Documentation
 - [ ] Add more examples to the repository. We need both decision-support and ML-oriented examples.
 - [ ] Create a chart with decision processes being made inside *WaveML*. It should be clear what resource will be used in the background based on *ENV* variables.
+- [ ] Create an architecture diagram also showing the *OIDC* flow.
+- [ ] FAQ section in Wiki.
