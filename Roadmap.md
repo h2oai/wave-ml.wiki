@@ -10,7 +10,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [x] Support *H2O Steam*, if available, to instantiate *DAI*. We should be able to spin both plane and multinode instances.
 - [x] Integrate *OpenID* with *WaveML* so *DAI* can be used both with user/password and token approach.
 - [x] Provide a way to *deploy* a model and *predict* on the deployed model.
-- [ ] Move API from GitHub frontpage to a more appropriate place.
+- [x] Move API from GitHub frontpage to a more appropriate place.
 
 # Topics
 
