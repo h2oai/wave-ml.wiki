@@ -4,6 +4,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 
 ## v0.5.0 (April 2021)
 - [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
+- [ ] Provide hyper-parameters for the model building.
 
 ## v0.4.0 (March 2021 - April 2021)
 - [x] Integrate *H2O DriverlessAI* client with current codebase. Unify the API and make *DAI* usable locally if available.
@@ -25,9 +26,6 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 ## ML oriented functionality
 - [ ] Explore the advantages of automatic data typing for the rest of the columns (other than a target column).
 - [ ] Incorporate a validation dataset option for the model building process.
-- [ ] Provide hyper-parameters for the model building.
-
-## API
 - [ ] Provide a way to *explain* a model. (Might be not possible from MLOps yet).
 
 ## CI/CD
