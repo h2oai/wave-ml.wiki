@@ -2,9 +2,11 @@
 
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are ongoing.
 
-## v0.5.0 (April 2021)
+## V0.6.0 (May 2021)
 - [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
-- [ ] Provide hyper-parameters for the model building.
+
+## v0.5.0 (April 2021)
+- [x] Provide hyper-parameters for the model building.
 
 ## v0.4.0 (March 2021 - April 2021)
 - [x] Integrate *H2O DriverlessAI* client with current codebase. Unify the API and make *DAI* usable locally if available.
@@ -21,7 +23,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [ ] Look at the *MOJO* and *Python scoring pipeline* as the alternative way of loading a model into *Wave ML*.
 - [ ] Train model from `Pandas.DataFrame` and `H2OFrame`.
 - [ ] Provide a way to pass a DAI/H2O-3 client for the user.
-- [ ] Explore the advantages of having a component to Wave able to handle building and deploying of a model.
+- [ ] Explore the advantages of having a regular Wave component able to handle building and deploying a model.
 
 ## ML oriented functionality
 - [ ] Explore the advantages of automatic data typing for the rest of the columns (other than a target column).
