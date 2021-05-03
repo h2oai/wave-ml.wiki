@@ -2,7 +2,7 @@
 
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are ongoing.
 
-## V0.6.0 (May 2021)
+## v0.6.0 (May 2021)
 - [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 
 ## v0.5.0 (April 2021)
