@@ -22,7 +22,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [ ] Explore the possibilities to spin *H2O-3* on *H2O Steam*.
 - [x] Explore the model deployment process using *MLOps*.
 - [ ] Look at the *MOJO* and *Python scoring pipeline* as the alternative way of loading a model into *Wave ML*.
-- [ ] Train model from `Pandas.DataFrame` and `H2OFrame`.
+- [ ] Train model from `Pandas.DataFrame`, `H2OFrame` and `datatable`.
 - [ ] Provide a way to pass a DAI/H2O-3 client for the user.
 - [ ] Explore the advantages of having a regular Wave component able to handle building and deploying a model.
 
@@ -37,4 +37,4 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [ ] Add more examples to the repository. We need both decision-support and ML-oriented examples.
 - [ ] Create a chart with decision processes being made inside *WaveML*. It should be clear what resource will be used in the background based on *ENV* variables.
 - [ ] Create an architecture diagram also showing the *OIDC* flow.
-- [ ] FAQ section in Wiki.
+- [x] FAQ section in Wiki.
