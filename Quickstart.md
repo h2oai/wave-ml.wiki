@@ -11,11 +11,11 @@ First off, set up a directory and install Wave, Wave ML and other dependencies u
 > ./venv/bin/pip install h2o-wave[ml] datatable sklearn
 ```
 
-Download or copy a [`quickstart.py`](https://github.com/h2oai/wave-ml/blob/main/examples/quickstart.py) and [dataset]() from repository. E.g.:
+Download or copy a [`quickstart.py`](https://github.com/h2oai/wave-ml/blob/main/examples/quickstart.py) and [dataset](https://github.com/h2oai/wave-ml/blob/main/examples/quickstart-cloud-app/titanic.csv) from repository. E.g.:
 
 ```shell
 > wget https://raw.githubusercontent.com/h2oai/wave-ml/main/examples/quickstart.py
-> wget titanic.csv
+> wget https://raw.githubusercontent.com/h2oai/wave-ml/main/examples/quickstart-cloud-app/titanic.csv
 ```
 
 Run Wave in other terminal window as described [here](https://wave.h2o.ai/docs/tutorial-hello#step-1-start-the-wave-server) and run the app:
@@ -24,7 +24,7 @@ Run Wave in other terminal window as described [here](https://wave.h2o.ai/docs/t
 > ./venv/bin/wave run quickstart
 ```
 
-Head to your browser to `http://localhost:10101/demo`. You should see a simple application:
+Head to your browser to http://localhost:10101/demo. You should see a simple application:
 
 <kbd><img src="assets/cm.gif" alt="confusion matrix"></kbd>
 
