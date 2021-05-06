@@ -4,6 +4,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 
 ## v0.6.0 (May 2021)
 - [x] Incorporate a validation dataset option for the model building process.
+- [x] Support choosing of columns for categories, features and dropping for the model building process.
 - [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 
 ## v0.5.0 (April 2021)
