@@ -1,4 +1,4 @@
-# Quick Start
+# Quick Start Guide
 
 This guide shows how to quickly start with Wave and Wave ML.
 
