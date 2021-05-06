@@ -2,5 +2,7 @@
 * [[Roadmap]]
 
 **Guides**
+* [[Quickstart]]
+* [[Cloud]]
 * [[Developer]]
 * [[FAQ]]

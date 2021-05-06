@@ -18,7 +18,7 @@ Source the resulting `venv`:
 > source ./venv/bin/activate
 ```
 
-A good start is to run Wave ML locally utilizing H2O-3. Open a different console and run your Wave server inside it. You can download it from [here](https://github.com/h2oai/wave/releases). See the first step [here](https://wave.h2o.ai/docs/tutorial-hello#step-1-start-the-wave-server) if you are not sure.
+A good start is to run Wave ML locally utilizing H2O-3. Open a different terminal window and run your Wave server inside it. You can download it from [here](https://github.com/h2oai/wave/releases). See the first step [here](https://wave.h2o.ai/docs/tutorial-hello#step-1-start-the-wave-server) if you are not sure.
 
 Install the examples requirements and run the quickstart:
 
@@ -49,7 +49,7 @@ export H2O_WAVE_ML_STEAM_VERIFY_SSL=False
 ```
 
 5. Provide the missing credentials, and your DAI instance name. Ask on the slack channel.
-6. Source the script both for Wave and your app console and run the Wave.
+6. Source the script both for Wave and your app terminal window and run the Wave.
 7. Check if OpenID is working just by looking at http://localhost:10101/ - if it's asking to log in.
 
 This setup ensures a quick iteration during your development process. The app is running locally but Wave ML behaves like on the Cloud.
