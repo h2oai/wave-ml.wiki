@@ -56,6 +56,8 @@ Value = "my-dai"
 
 Just keep in mind that this setting probably won't work for the other users.
 
+## Steam SSL Error
+
 The connection to the Steam might not be secured. This depends on the Cloud environment you are connecting to. If you end up with an SSL error include this to ignore it:
 
 ```toml
