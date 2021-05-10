@@ -2,10 +2,13 @@
 
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are ongoing.
 
+## v0.7.0 (May 2021)
+- [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
+- [ ] Train model from `Pandas.DataFrame`, `H2OFrame` and `datatable`.
+
 ## v0.6.0 (May 2021)
 - [x] Incorporate a validation dataset option for the model building process.
 - [x] Support choosing of columns for categories, features and dropping for the model building process.
-- [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 
 ## v0.5.0 (April 2021)
 - [x] Provide hyper-parameters for the model building.
@@ -23,7 +26,6 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [ ] Explore the possibilities to spin *H2O-3* on *H2O Steam*.
 - [x] Explore the model deployment process using *MLOps*.
 - [ ] Look at the *MOJO* and *Python scoring pipeline* as the alternative way of loading a model into *Wave ML*.
-- [ ] Train model from `Pandas.DataFrame`, `H2OFrame` and `datatable`.
 - [ ] Provide a way to pass a DAI/H2O-3 client for the user.
 - [ ] Explore the advantages of having a regular Wave component able to handle building and deploying a model.
 
