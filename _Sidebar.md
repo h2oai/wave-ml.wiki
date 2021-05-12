@@ -4,5 +4,6 @@
 **Guides**
 * [[Quickstart]]
 * [[Cloud]]
+* [[Standalone]]
 * [[Developer]]
 * [[FAQ]]

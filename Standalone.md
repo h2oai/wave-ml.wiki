@@ -8,7 +8,7 @@ There is no special setup if you want to use H2O-3 backend. Just import package 
 
 ## DAI Setup
 
-There are some steps necessary to enable Steam + DAI + MLOps integration:
+This setup will use a private cloud used for a Wave ML development. The steps necessary to enable Steam + DAI + MLOps integration:
 
 1. Install the Wave ML package from the GitHub repo. Check [releases](https://github.com/h2oai/wave-ml/releases) section. (The package on `pip` doesn't have all dependencies.)
 2. Set up your OpenID account. Ask on the slack channel.
