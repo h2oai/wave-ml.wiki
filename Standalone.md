@@ -28,4 +28,4 @@ export H2O_WAVE_ML_STEAM_VERIFY_SSL=False
 ```
 
 5. Provide the missing credentials and your DAI instance name. Ask on the slack channel.
-6. Go to this address http://h2oaicloud.44.238.254.140.nip.io/auth/get-token , authenticate and use the token provided in the API calls where `refresh_token` is required (`build_model()`, `get_model()`).
+6. Go to this address http://h2oaicloud.44.238.254.140.nip.io/auth/get-token , authenticate with OpenID and use the token provided in the API calls where `refresh_token` is required (`build_model()`, `get_model()`).
