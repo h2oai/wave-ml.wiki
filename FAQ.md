@@ -23,7 +23,7 @@ You are not obligated to use it, however. You can freely use H2O-3 in Wave if it
 It's not a goal for Wave ML to be a 100% replacement for DAI and H2O-3 clients. The **ideal** end goal, however, would be to unify whatever is possible for those two clients.
 
 ### Are there plans to support Pandas.DataFrame or H2OFrame?
-Yes, there are plans to support even *datatable*. It's in [[Roadmap]].
+Yes. Pandas is already supported and there are plans to support even *datatable*. It's in [[Roadmap]].
 
 ### Are there plans to support sklearn models in the future?
 No.
