@@ -3,8 +3,8 @@
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are ongoing.
 
 ## v0.7.0 (May 2021)
-- [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
-- [ ] Train model from `Pandas.DataFrame`, `H2OFrame` and `datatable`.
+- [x] Make Steam utility functions and option to specify instance in runtime.
+- [x] Train, test and validate the model using `Pandas.DataFrame`.
 
 ## v0.6.0 (May 2021)
 - [x] Incorporate a validation dataset option for the model building process.
@@ -31,7 +31,9 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 
 ## ML oriented functionality
 - [x] Explore the advantages of automatic data typing for the rest of the columns (other than a target column).
+- [ ] Make other dataframes working with Wave ML - `H2OFrame` and `datatable`.
 - [ ] Provide a way to *explain* a model. (Might be not possible from MLOps yet).
+- [ ] Create a program able to generate a template Wave App based on a given dataset. Useful to quickly start a predictive app.
 
 ## CI/CD
 - [ ] Set up automatic testing to test Steam->DAI->MLOps integration.
