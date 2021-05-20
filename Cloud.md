@@ -54,7 +54,11 @@ Name = "H2O_WAVE_ML_STEAM_INSTANCE_NAME"
 Value = "my-dai"
 ```
 
-Just keep in mind that this setting probably won't work for the other users.
+You can specify the instance name in [build_model()](https://wave.h2o.ai/docs/api/h2o_wave_ml/ml#build_model) function as well:
+
+```python3
+model = build_model(_steam_dai_instance_name='my-dai')
+```
 
 ## Packages
 In order to use Steam and MLOps the Wave app needs to include their clients in a requirements file. These packages are not part of a Wave ML installed by `pip`. Take a look for an example [here](https://github.com/h2oai/wave-ml/blob/main/examples/quickstart-cloud-app/requirements.txt).
