@@ -3,7 +3,7 @@
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are ongoing.
 
 ## v0.7.0 (May 2021)
-- [x] Make Steam utility functions and option to specify instance in runtime.
+- [x] Make Steam utility functions and an option to specify the instance in runtime.
 - [x] Train, test and validate the model using `Pandas.DataFrame`.
 
 ## v0.6.0 (May 2021)
@@ -39,7 +39,7 @@ The roadmap page lists topics both scheduled to be implemented and/or explored. 
 - [ ] Set up automatic testing to test Steam->DAI->MLOps integration.
 
 ## Documentation
-- [ ] Add more examples to the repository. We need both decision-support and ML-oriented examples.
+- [x] Add more examples to the repository. We need both decision-support and ML-oriented examples.
 - [ ] Create a chart with decision processes being made inside *WaveML*. It should be clear what resource will be used in the background based on *ENV* variables.
-- [ ] Create an architecture diagram also showing the *OIDC* flow.
+- [x] Create an architecture diagram also showing the *OIDC* flow.
 - [x] FAQ section in Wiki.
