@@ -7,3 +7,6 @@
 * [[Standalone]]
 * [[Developer]]
 * [[FAQ]]
+
+Documentation
+* [[Architecture]]
