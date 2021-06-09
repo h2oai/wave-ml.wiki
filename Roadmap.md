@@ -2,6 +2,9 @@
 
 The roadmap page lists topics both scheduled to be implemented and/or explored. Some of the topics are ongoing.
 
+## V0.8.0 (June 2021)
+- [x] Add an option to download autodoc.
+
 ## v0.7.0 (May 2021)
 - [x] Make Steam utility functions and an option to specify the instance in runtime.
 - [x] Train, test and validate the model using `Pandas.DataFrame`.
