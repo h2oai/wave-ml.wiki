@@ -28,4 +28,4 @@ Wait until the model is complete and head your browser to http://localhost:10101
 
 <kbd><img src="assets/cm.gif" alt="confusion matrix"></kbd>
 
-You can find more useful info in [this blog](https://wave.h2o.ai/blog/ml-release-0.3.0).
+You can find more useful info in [this blog](https://wave.h2o.ai/blog/ml-release-0.8.1).
